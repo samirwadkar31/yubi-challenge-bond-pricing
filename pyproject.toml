@@ -1,0 +1,6 @@
+[project]
+name = "bond-engine"
+version = "1.0.0"
+description = "Deterministic high-precision bond pricing engine. Runtime dependencies: none."
+requires-python = "==3.12.*"
+dependencies = []
